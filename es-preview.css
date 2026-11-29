@@ -13,3 +13,87 @@
     --border: #C9DFEB;
     --shadow: 0 4px 14px rgba(52, 100, 130, 0.12);
 }
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 500;
+}
+
+/* Main header */
+
+header {
+    background: var(--blue);
+    color: #FFFFFF;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 6px solid var(--orange);
+}
+
+header h1 {
+    margin: 0;
+    font-family: "RocknRoll One", sans-serif;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+/* Main content */
+
+main {
+    width: min(900px, calc(100% - 32px));
+    margin: 35px auto;
+    padding: 28px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+main h2 {
+    margin-top: 0;
+    color: var(--blue-dark);
+    font-family: "RocknRoll One", sans-serif;
+    font-size: 1.6rem;
+}
+
+main p {
+    line-height: 1.8;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 14px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    main {
+        margin: 22px auto;
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    main h2 {
+        font-size: 1.3rem;
+    }
+}
+
