@@ -97,3 +97,51 @@ main p {
     }
 }
 
+/* Navigation menu */
+
+.preview-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.preview-menu button {
+    flex: 1 1 160px;
+    padding: 14px 18px;
+    border: 2px solid var(--blue-dark);
+    border-radius: 30px;
+    background: var(--blue);
+    color: #FFFFFF;
+    font-family: "RocknRoll One", sans-serif;
+    font-size: 0.95rem;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--blue-dark);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.preview-menu button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--blue-dark);
+}
+
+.preview-menu button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 var(--blue-dark);
+}
+
+.preview-menu button:nth-child(2) {
+    background: var(--orange);
+    border-color: var(--orange-dark);
+    box-shadow: 0 4px 0 var(--orange-dark);
+}
+
+.preview-menu button:nth-child(2):hover {
+    box-shadow: 0 6px 0 var(--orange-dark);
+}
+
+.preview-menu button:nth-child(2):active {
+    box-shadow: 0 2px 0 var(--orange-dark);
+}
+
+
