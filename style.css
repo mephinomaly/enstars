@@ -191,7 +191,7 @@ body.page-leaving {
         transition: none;
     }
 }
-/* Gentle story result transitions */
+
 #story-list {
     opacity: 1;
     transition: opacity 180ms ease;
@@ -232,7 +232,7 @@ body.page-leaving {
     color: var(--accent-dark);
 }
 
-/* In Memoriam two-column layout */
+
 .story-layout {
     display: grid;
     grid-template-columns: minmax(0, 1.85fr) minmax(250px, 1fr);
@@ -241,7 +241,7 @@ body.page-leaving {
     margin-top: 28px;
 }
 
-/* Event information sidebar */
+
 .event-info {
     background: var(--surface-soft);
     border: 1px solid var(--border);
@@ -249,7 +249,7 @@ body.page-leaving {
     padding: 20px;
 }
 
-/* Sidebar headings */
+
 .event-info h2 {
     margin-top: 0;
 }
@@ -259,7 +259,7 @@ body.page-leaving {
     margin-bottom: 8px;
 }
 
-/* Smaller circular character portraits */
+
 .event-info .story-characters {
     display: flex;
     flex-wrap: wrap;
@@ -273,7 +273,7 @@ body.page-leaving {
     object-fit: cover;
 }
 
-/* Event type label */
+
 .event-type {
     display: inline-block;
     background: var(--accent);
@@ -287,7 +287,7 @@ body.page-leaving {
 
 
 
-/* Card CG gallery */
+
 .card-cgs {
     margin-top: 20px;
     padding-top: 14px;
@@ -304,7 +304,7 @@ body.page-leaving {
     color: var(--accent-dark);
 }
 
-/* Individual card entries */
+
 .card-cg-entry {
     margin-top: 20px;
     padding-bottom: 18px;
@@ -315,7 +315,7 @@ body.page-leaving {
     border-bottom: none;
 }
 
-/* Rarity stars */
+
 .card-cg-stars {
     text-align: center;
     color: #D5A642;
@@ -324,7 +324,7 @@ body.page-leaving {
     margin-bottom: 10px;
 }
 
-/* Unbloomed and bloomed pair */
+
 .card-cg-pair {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -360,14 +360,14 @@ body.page-leaving {
 
 
 
-/* Mobile layout */
+
 @media (max-width: 700px) {
     .story-layout {
         grid-template-columns: 1fr;
     }
 }
 
-/* Card artwork lightbox */
+
 .card-lightbox {
     display: none;
     position: fixed;
@@ -394,7 +394,7 @@ body.page-leaving {
     box-shadow: 0 8px 35px rgba(0, 0, 0, 0.35);
 }
 
-/* Close button */
+
 .card-lightbox-close {
     position: absolute;
     top: 20px;
@@ -412,7 +412,7 @@ body.page-leaving {
     color: #D5A642;
 }
 
-/* Lightbox navigation arrows */
+
 .card-lightbox-prev,
 .card-lightbox-next {
     position: absolute;
@@ -447,7 +447,7 @@ body.page-leaving {
 }
 
 
-/* Smaller screens */
+
 @media (max-width: 600px) {
     .card-lightbox {
         padding: 15px;
@@ -478,7 +478,6 @@ body.page-leaving {
 }
 }
 
-/* Character portraits inside chapter links */
 .chapter-group a {
     display: flex;
     flex-direction: column;
@@ -486,14 +485,14 @@ body.page-leaving {
     gap: 8px;
 }
 
-/* Chapter character portrait row */
+
 .chapter-characters {
     display: flex;
     align-items: center;
     gap: 6px;
 }
 
-/* Individual character portraits */
+
 .chapter-characters img {
     width: 36px;
     height: 36px;
@@ -501,7 +500,7 @@ body.page-leaving {
     object-fit: cover;
     display: block;
 }
-/* Homepage character selector */
+
 .character-grid {
     display: flex;
     flex-wrap: wrap;
@@ -526,7 +525,7 @@ body.page-leaving {
     border-radius: 50%;
 }
 
-/* Characters selected individually */
+
 .character-button.selected {
     background: #493F55;
     border: 4px solid #493F55;
@@ -551,7 +550,7 @@ body.page-leaving {
     font-weight: bold;
 }
 
-/* Characters included through a unit selection */
+
 .character-button.unit-selected:not(.selected) {
     background: #493F55;
     border: 4px dashed #493F55;
@@ -575,13 +574,13 @@ body.page-leaving {
     font-size: 12px;
     font-weight: bold;
 }
-/* OISU dark mode */
+
 :root[data-theme="dark"] .oissu__embed .oissu {
     background-color: #211D29 !important;
     color: #F4EFFA !important;
 }
 
-/* OISU toolbar */
+
 :root[data-theme="dark"] .oissu__embed .os-toolbar.top {
     background-color: #292331 !important;
     color: #F4EFFA !important;
@@ -596,7 +595,7 @@ body.page-leaving {
     color: #FFFFFF !important;
     background-color: #554762 !important;
 }
-/* OISU dark mode colours */
+
 :root[data-theme="dark"] .oissu__embed {
     --os-text-color: #F4EFFA;
     --os-bubble-color: #352D40;
@@ -606,7 +605,7 @@ body.page-leaving {
     --os-toolbar-icon-color: #F4EFFA;
     --os-identifier-color: #E5D5F5;
 }
-/* OISU bottom toolbar dark mode */
+
 :root[data-theme="dark"] .oissu__embed .os-toolbar.bottom {
     background-color: #292331 !important;
     color: #F4EFFA !important;
@@ -621,7 +620,7 @@ body.page-leaving {
     color: #FFFFFF !important;
     background-color: #554762 !important;
 }
-/* Theme toggle button */
+
 .theme-button {
     border: 1px solid var(--border);
     background: var(--surface);
@@ -634,7 +633,7 @@ body.page-leaving {
     font-weight: bold;
     line-height: 20.8px;
 }
-/* Confession Night story header */
+
 .confession-header {
     display: flex;
     align-items: center;
@@ -668,7 +667,7 @@ body.page-leaving {
     border-radius: 10px;
 }
 
-/* Mobile layout */
+
 @media (max-width: 500px) {
     .confession-header {
         gap: 12px;
@@ -680,7 +679,7 @@ body.page-leaving {
         flex-basis: 105px;
     }
 }
-/* Backdoor — prose reading page */
+
 
 .prose-story-page {
     max-width: 820px;
@@ -741,7 +740,7 @@ body.page-leaving {
         line-height: 1.85;
     }
 }
-/* Backdoor section dividers */
+
 .prose-story-divider {
     display: flex;
     align-items: center;
@@ -763,7 +762,7 @@ body.page-leaving {
     letter-spacing: 5px;
     font-weight: 600;
 }
-/* Backdoor footnotes */
+
 .footnote-ref {
     display: inline-block;
     margin-left: 2px;
@@ -830,7 +829,7 @@ body.page-leaving {
 .footnote-back:hover {
     background: var(--border);
 }
-/* Backdoor introductory note */
+
 .prose-story-intro {
     max-width: 720px;
     margin: 0 auto 28px;
@@ -851,7 +850,7 @@ body.page-leaving {
         font-size: 0.88rem;
     }
 }
-/* Backdoor translation information */
+
 .prose-story-info {
     margin-top: 36px;
     padding-top: 24px;
