@@ -950,9 +950,35 @@
         "url": "./stories/scout/keito-lecture/index.html",
         "dateAdded": "2026-11-24"
     }
+},
+          {
+    "id": "eden-vs-undead",
+    "title": "Eden VS UNDEAD",
+    "type": "main",
+    "image": "./images/stories/main/eden-vs-undead/mm.png",
+    "characters": [
+       "adonis",
+      "kaoru",
+      "rei",
+      "koga",
+      "nagisa",
+      "jun",
+      "hiyori",
+      "ibara"
+    ],
+        "era": "es!!",
+       "description": " Eden are eager to prove they are the pinnacle of idols. They expect to struggle in the pelimanries match in Adonis' homeland, Boemika, but it seems UNDEAD have incurred the animosity of the local people...",
+    "url": "./stories/main/eden-vs-undead/index.html",
+    "dateAdded": "2026-11-30",
+    "eventDate": "2026-11-30",
+    "latestChapter": {
+        "title": "Chapter 1",
+        "url": "./stories/main/eden-vs-undead/index.html",
+        "dateAdded": "2026-11-30"
+    }
 }
  
-    
+   
        ]
 }
 
