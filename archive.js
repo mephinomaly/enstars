@@ -126,7 +126,7 @@ function renderLatestUpdate() {
 )[0];
 
     if (!latestStory) {
-        latestUpdateContent.textContent = "No updates available yet ♡";
+        latestUpdateContent.textContent = "No updates available yet ✧";
         return;
     }
 
@@ -395,7 +395,7 @@ characterGrid.appendChild(unitSection);
 
     if (agencyCharacters.length === 0) {
         characterGrid.appendChild(
-            makeElement("p", "empty-state", "No characters added yet ♡")
+            makeElement("p", "empty-state", "No characters added yet ✧")
         );
     }
 }
@@ -454,7 +454,7 @@ const matchesUnit = unitCharacters.every(id =>
         const empty = makeElement(
             "div",
             "empty-state",
-            "No translations found ♡ Try changing your search or filters."
+            "No translations found ✧ Try changing your search or filters."
         );
 
         storyList.appendChild(empty);
@@ -496,14 +496,14 @@ if (story.id === "backdoor") {
 
             image.addEventListener("error", () => {
                 image.replaceWith(
-                    makeElement("span", "story-image-placeholder", "♡")
+                    makeElement("span", "story-image-placeholder", "✧")
                 );
             });
 
             thumbnail.appendChild(image);
         } else {
             thumbnail.appendChild(
-                makeElement("span", "story-image-placeholder", "♡")
+                makeElement("span", "story-image-placeholder", "✧")
             );
         }
 
