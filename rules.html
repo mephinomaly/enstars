@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rules ☾ | MEPHINOMALY</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="./index.html">MEPHINOMALY ☾</a>
+
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+            <a class="back-link" href="./index.html">
+                ← Back to the archive
+            </a>
+
+            <div class="prose-story-header">
+                <h1>Archive Rules ☾</h1>
+                <p class="prose-story-subtitle">
+                    ghghhg.
+                </p>
+            </div>
+
+            <div class="prose-story-content">
+
+                <h2>1.</h2>
+                <p>hh</p>
+
+                <h2>2.</h2>
+                <p>hhh</p>
+
+                <h2>3.</h2>
+                <p>hh</p>
+
+            </div>
+
+        </article>
+    </main>
+
+    <script src="./page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.textContent = isDark ? "☀ Light mode" : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme === "dark";
+
+            if (isDark) {
+                document.documentElement.dataset.theme = "light";
+                localStorage.setItem("archive-theme", "light");
+            } else {
+                document.documentElement.dataset.theme = "dark";
+                localStorage.setItem("archive-theme", "dark");
+            }
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>
