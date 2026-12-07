@@ -907,3 +907,10 @@ body.page-leaving {
     margin: 20px auto;
     border-radius: 8px;
 }
+@media (max-width: 600px) {
+    .chapters,
+    .event-info {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
