@@ -189,7 +189,7 @@ function renderCharacters() {
 
     agencyHeading.textContent = agency ? agency.name : "";
 
-    // agency nav buttons
+
     agencies.forEach(item => {
         const button = makeElement(
             "button",
@@ -216,12 +216,12 @@ function renderCharacters() {
         agencyTabs.appendChild(button);
     });
 
-    // assign agency
+ 
     const agencyCharacters = characters.filter(
         character => character.agency === currentAgency
     );
 
-  // charac by unit
+
 const units = [...new Set(
     agencyCharacters.map(character => character.unit)
 )];
@@ -283,7 +283,7 @@ units.sort((a, b) => {
             character => character.unit === unit
         );
 const unitSection = makeElement("div", "unit-section");
-        // clickable unit heading
+    
         const allSelected = unitCharacters.every(character =>
             selectedCharacters.includes(character.id)
         );
@@ -322,7 +322,7 @@ renderStoriesWithTransition();
 
       unitSection.appendChild(unitButton);
 
-        //charac portraits
+   
         const characterRow = makeElement("div", "unit-characters");
 
         unitCharacters.forEach(character => {
@@ -464,7 +464,6 @@ const matchesUnit = unitCharacters.every(id =>
    filteredStories
     .sort((a, b) => new Date(b.eventDate || "1900-01-01") - new Date(a.eventDate || "1900-01-01"))
     .forEach(story => {
-     // card expand
 const card = makeElement("details", "story-card");
 
 if (story.type === "idol") {
@@ -509,7 +508,7 @@ if (story.id === "backdoor") {
 
         summary.appendChild(thumbnail);
 
-        // title story info
+
         const heading = makeElement("div", "story-heading");
 
         heading.appendChild(
