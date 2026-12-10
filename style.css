@@ -917,20 +917,21 @@ body.page-leaving {
         max-width: 100%;
     }
 }
+
+.chapter-page .oissu {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+}
+
 @media (max-width: 700px) {
-
-    .oissu__embed {
-        border: none !important;
-        box-shadow: none !important;
-        background: transparent !important;
-        padding: 0 !important;
-    }
-
-    .oissu__embed .oissu {
-        background: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-        border-radius: 0 !important;
+    .chapter-page .oissu {
         width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
     }
 }
