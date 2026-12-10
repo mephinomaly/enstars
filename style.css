@@ -917,3 +917,20 @@ body.page-leaving {
         max-width: 100%;
     }
 }
+@media (max-width: 700px) {
+
+    .oissu__embed {
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        padding: 0 !important;
+    }
+
+    .oissu__embed .oissu {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        width: 100% !important;
+    }
+}
