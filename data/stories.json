@@ -362,6 +362,13 @@
     "unit": "switch",
     "agency": "new-dimension",
     "image": "./images/characters/switch/sora.png"
+    },
+    {
+  "id": "nice",
+    "name": "Nice Fortnite Thunder",
+    "unit": "other",
+    "agency": "other",
+    "image": "./images/characters/other/nice.png"
     }
   ],
    "stories": [
@@ -964,7 +971,8 @@
       "nagisa",
       "jun",
       "hiyori",
-      "ibara"
+      "ibara",
+      "nice"
     ],
         "era": "es!!",
        "description": "Eden are eager to prove they are the pinnacle of idols. They expect to struggle in the pelimanries match in Adonis' homeland, Boemika, but it seems UNDEAD have incurred the animosity of the local people...",
