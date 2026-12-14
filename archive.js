@@ -19,7 +19,8 @@ const agencies = [
     { id: "starmaker", name: "STARMAKER PRODUCTION" },
     { id: "cosmic-production", name: "COSMIC PRODUCTION" },
     { id: "rhythm-link", name: "Rhythm Link" },
-    { id: "new-dimension", name: "NEW DIMENSION" }
+    { id: "new-dimension", name: "NEW DIMENSION" },
+    { id: "other", name: "Other" }
 ];
 
 const unitNames = {
@@ -248,7 +249,10 @@ const unitOrders = {
     "new-dimension": [
         "knights",
         "switch"
-    ]
+    ],
+    "other": [
+        "other"
+        ]
 };
 
 const unitOrder = unitOrders[currentAgency] || [];
@@ -275,7 +279,8 @@ units.sort((a, b) => {
     "2wink": "2wink",
     crazyb: "Crazy:B",
     knights: "Knights",
-    switch: "Switch"
+    switch: "Switch",
+        other: "Other"
 };
 
     units.forEach(unit => {
@@ -682,7 +687,7 @@ renderStories();
         characterGrid.textContent = "Could not load character information.";
 
         storyList.textContent =
-            "Could not load the archive. Please check data/stories.json.";
+            "Could not load the directory. Tell Mephi to check stories.json.";
     }
 }
 
