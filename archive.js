@@ -751,7 +751,7 @@ themeButton.addEventListener("click", () => {
     const nextTheme = isDark ? "light" : "dark";
 
     document.documentElement.dataset.theme = nextTheme;
-    localStorage.setItem("archive-theme", nextTheme);
+    localStorage.setItem("mephis-directory-theme", nextTheme);
 
     updateThemeButton();
 });
