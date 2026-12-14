@@ -251,7 +251,7 @@ const unitOrders = {
         "switch"
     ],
     "other": [
-        "other"
+        "Thunderbolt Entertainment"
         ]
 };
 
