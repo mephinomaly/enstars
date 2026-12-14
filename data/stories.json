@@ -984,6 +984,22 @@
         "url": "./stories/main/eden-vs-undead/epilogue-3.html",
         "dateAdded": "2026-11-30"
     }
+},
+     {
+    "id": "fulfilling-days",
+    "title": "Fulfilling Days That Pass By",
+    "type": "idol",
+    "image": "./images/stories/idol-stories/fulfilling-days/reibmu.webp",
+    "characters": ["rei", "mitsuru", "kaoru", "adonis", "koga"],
+  "description": ".",
+    "url": "./stories/idol-stories/fulfilling-days/index.html",
+    "dateAdded": "2026-12-14",
+    "eventDate": "2026-11-10",
+    "latestChapter": {
+        "title": "Fulfilling Days That Pass By",
+        "url": "./stories/idol-stories/fulfilling-days/index.html",
+        "dateAdded": "2026-12-14"
+    }
 }
  
    
