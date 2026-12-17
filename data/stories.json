@@ -1000,6 +1000,22 @@
         "url": "./stories/idol-stories/fulfilling-days/index.html",
         "dateAdded": "2026-12-14"
     }
+},
+     {
+    "id": "thoughts-i-want-to-convey",
+    "title": "Thoughts I Want To Convey",
+    "type": "idol",
+    "image": "./images/stories/idol-stories/thoughts-i-want-to-convey/adonisbmu.webp",
+    "characters": ["adonis", "kaoru", "tomoya"],
+  "description": "eep",
+    "url": "./stories/idol-stories/fulfilling-days/index.html",
+    "dateAdded": "2026-12-17",
+    "eventDate": "2026-11-10",
+    "latestChapter": {
+        "title": "Thoughts I Want To Convey",
+        "url": "./stories/idol-stories/thoughts-i-want-to-convey/index.html",
+        "dateAdded": "2026-12-17"
+    }
 }
  
    
