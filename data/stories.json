@@ -963,6 +963,9 @@
     "title": "Eden VS UNDEAD",
     "type": "main",
     "image": "./images/stories/main/eden-vs-undead/mm.png",
+             "statuses": [
+        "complete"
+    ],
     "characters": [
        "adonis",
       "kaoru",
@@ -990,6 +993,9 @@
     "title": "Fulfilling Days That Pass By",
     "type": "idol",
     "image": "./images/stories/idol-stories/fulfilling-days/reibmu.webp",
+        "statuses": [
+        "complete"
+    ],
     "characters": ["rei", "mitsuru", "kaoru", "adonis", "koga"],
   "description": "If you can catch up, then by all means try. I'll show you a run worthy of rivaling even Tenma-kun's…♪",
     "url": "./stories/idol-stories/fulfilling-days/index.html",
@@ -1006,6 +1012,9 @@
     "title": "Thoughts I Want To Convey",
     "type": "idol",
     "image": "./images/stories/idol-stories/thoughts-i-want-to-convey/adonisbmu.webp",
+        "statuses": [
+        "complete"
+    ],
     "characters": ["adonis", "kaoru", "tomoya"],
   "description": "And if my performance can bring even the smallest glimmer of hope to someone who's going through a difficult time, then that alone would make me happy...♪",
     "url": "./stories/idol-stories/thoughts-i-want-to-convey/index.html",
