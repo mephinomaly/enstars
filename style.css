@@ -917,4 +917,51 @@ body.page-leaving {
         max-width: 100%;
     }
 }
+.story-statuses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 9px;
+}
 
+.status-tag {
+    display: inline-block;
+    padding: 3px 9px;
+    border: 1px solid currentColor;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.status-complete {
+    color: #66856F;
+    background: rgba(102, 133, 111, 0.10);
+}
+
+.status-in-progress {
+    color: #96743D;
+    background: rgba(150, 116, 61, 0.10);
+}
+
+.status-needs-proofreading {
+    color: #A66F83;
+    background: rgba(166, 111, 131, 0.10);
+}
+
+:root[data-theme="dark"] .status-complete {
+    color: #A6CBAF;
+    background: rgba(166, 203, 175, 0.10);
+}
+
+:root[data-theme="dark"] .status-in-progress {
+    color: #E3C58B;
+    background: rgba(227, 197, 139, 0.10);
+}
+
+:root[data-theme="dark"] .status-needs-proofreading {
+    color: #DDA6B8;
+    background: rgba(221, 166, 184, 0.10);
+}
