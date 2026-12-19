@@ -23,10 +23,10 @@ const agencies = [
     { id: "other", name: "Other" }
 ];
 
-const unitNames = {
-    undead: "UNDEAD",
-    eden: "Eden",
-    alkaloid: "ALKALOID"
+const statusLabels = {
+    "complete": "Complete",
+    "in-progress": "In progress",
+    "needs-proofreading": "Needs proofreading"
 };
 
 function makeElement(tag, className, text) {
@@ -527,6 +527,19 @@ if (story.id === "backdoor") {
         heading.appendChild(
             makeElement("span", "story-type", typeName)
         );
+        const statusContainer = makeElement("div", "story-statuses");
+(story.statuses || []).forEach(status => {
+    if (!statusLabels[status]) return;
+    const tag = makeElement(
+        "span",
+        `status-tag status-${status}`,
+        statusLabels[status]
+    );
+    statusContainer.appendChild(tag);
+});
+if (statusContainer.children.length > 0) {
+    heading.appendChild(statusContainer);
+}
 
         summary.appendChild(heading);
 
