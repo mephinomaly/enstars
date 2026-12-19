@@ -919,9 +919,22 @@ body.page-leaving {
 }
 .story-statuses {
     display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 9px
+    align-items: center;
+      flex-wrap: wrap;
+    gap: 6px;  
+    margin-top: 0
+}
+.story-heading .status-tag {
+    display: inline-block;
+    padding: 5px 10px;
+        border: 1px solid currentColor;
+        border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: normal;
+    text-transform: uppercase
+
 }
 
 .status-tag {
