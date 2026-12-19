@@ -926,13 +926,13 @@ body.page-leaving {
 
 .status-tag {
     display: inline-block;
-    padding: 3px 9px;
+    padding: 5px 10px;
     border: 1px solid currentColor;
     border-radius: 20px;
-    font-size: 9px;
+    font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.07em;
-    line-height: 1.5;
+    letter-spacing: 0.5px;
+    line-height: normal;
     text-transform: uppercase
 }
 
@@ -956,6 +956,27 @@ body.page-leaving {
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 16px
+}
+.story-heading {
+      display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.story-statuses {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 0;
+}
+
+.story-heading .status-tag {
+    padding: 5px 10px;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    line-height: normal;
 }
 
 :root[data-theme="dark"] .status-complete {
