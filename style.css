@@ -9,7 +9,7 @@
     --accent-dark: #80649F;
     --border: #DDD2EA;
     --shadow: 0 4px 16px rgba(105, 82, 135, 0.08);
-}
+}  
 
 :root[data-theme="dark"] {
     --bg: #211c22;
