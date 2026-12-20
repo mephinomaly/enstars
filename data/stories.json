@@ -899,6 +899,7 @@
     "title": "Scout! Amusement Park Show",
     "type": "scout",
     "image": "./images/stories/scout/park-live/kaorupark.png",
+    "statuses": ["complete"],  
     "characters": [
        "kaoru",
       "koga",
@@ -963,7 +964,7 @@
     "title": "Eden VS UNDEAD",
     "type": "main",
     "image": "./images/stories/main/eden-vs-undead/mm.png",
-            
+     "statuses": ["complete"],       
     "characters": [
        "adonis",
       "kaoru",

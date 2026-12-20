@@ -470,6 +470,12 @@ const matchesUnit = unitCharacters.every(id =>
     .sort((a, b) => new Date(b.eventDate || "1900-01-01") - new Date(a.eventDate || "1900-01-01"))
     .forEach(story => {
 const card = makeElement("details", "story-card");
+const cardStatus = (story.statuses || []).find(
+    status => statusLabels[status]
+);
+if (cardStatus) {
+    card.classList.add(`status-${cardStatus}`);
+}
 
 if (story.type === "idol") {
     card.classList.add("idol-story-card");
@@ -527,19 +533,7 @@ if (story.id === "backdoor") {
         heading.appendChild(
             makeElement("span", "story-type", typeName)
         );
-        const statusContainer = makeElement("div", "story-statuses");
-(story.statuses || []).forEach(status => {
-    if (!statusLabels[status]) return;
-    const tag = makeElement(
-        "span",
-        `status-tag status-${status}`,
-        statusLabels[status]
-    );
-    statusContainer.appendChild(tag);
-});
-if (statusContainer.children.length > 0) {
-    heading.appendChild(statusContainer);
-}
+       
 
         summary.appendChild(heading);
 

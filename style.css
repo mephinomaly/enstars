@@ -283,9 +283,26 @@ body.page-leaving {
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.5px;
+    line-height: normal
 }
 
+.event-labels .status-tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid currentColor;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: normal;
+    text-transform: uppercase;
+    line-height: normal;
+}
 
+ 
+  
+  
+    
 
 
 .card-cgs {
@@ -917,79 +934,47 @@ body.page-leaving {
         max-width: 100%;
     }
 }
-.story-statuses {
+
+.story-heading {
     display: flex;
     align-items: center;
-      flex-wrap: wrap;
-    gap: 6px;  
-    margin-top: 0
+    flex-wrap: wrap;
+    gap: 8px;
 }
+
+.story-heading .story-statuses {
+    display: flex;
+    flex-basis: 100%;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+}
+
 .story-heading .status-tag {
     display: inline-block;
-    padding: 5px 10px;
-        border: 1px solid currentColor;
-        border-radius: 20px;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    line-height: normal;
-    text-transform: uppercase
-
-}
-
-.status-tag {
-    display: inline-block;
-    padding: 5px 10px;
+    padding: 3px 8px;
     border: 1px solid currentColor;
     border-radius: 20px;
-    font-size: 0.75rem;
+    font-size: 0.65rem;
     font-weight: 700;
     letter-spacing: 0.5px;
     line-height: normal;
-    text-transform: uppercase
+    text-transform: uppercase;
 }
 
 .status-complete {
     color: #66856F;
-    background: rgba(102, 133, 111, 0.10)
+    background: rgba(102, 133, 111, 0.10);
 }
 
 .status-in-progress {
     color: #96743D;
-    background: rgba(150, 116, 61, 0.10)
+    background: rgba(150, 116, 61, 0.10);
 }
 
 .status-needs-proofreading {
     color: #A66F83;
-    background: rgba(166, 111, 131, 0.10)
-}
-.event-labels {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 16px
-}
-.story-heading {
-      display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.story-statuses {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 0;
-}
-
-.story-heading .status-tag {
-    padding: 5px 10px;
-    font-size: 0.75rem;
-    letter-spacing: 0.5px;
-    line-height: normal;
+    background: rgba(166, 111, 131, 0.10);
 }
 
 :root[data-theme="dark"] .status-complete {
