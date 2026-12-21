@@ -963,18 +963,18 @@ body.page-leaving {
 }
 
 .status-complete {
-    color: #66856F;
-    background: rgba(102, 133, 111, 0.10);
+    color: #9074D2;
+    background: rgba(111, 102, 133, 0.1);
 }
 
 .status-in-progress {
-    color: #96743D;
-    background: rgba(150, 116, 61, 0.10);
+    color: #E8ACEA;
+    background: rgba(148, 61, 150, 0.1);
 }
 
 .status-needs-proofreading {
-    color: #A66F83;
-    background: rgba(166, 111, 131, 0.10);
+    color: #58184E;
+    background: rgba(166, 111, 149, 0.1);
 }
 
 :root[data-theme="dark"] .status-complete {

@@ -504,6 +504,7 @@
     "title": "The Rhythm Link Championships: Arm Wrestling Tournament",
     "unit": "undead",
     "type": "idol",
+    "statuses": ["needs-proofreading"],
     "image": "./images/stories/idol-stories/adonis-rhythm-link-championships-4-star/adonis-arm.png",
     "characters": [
         "adonis",
@@ -531,6 +532,7 @@
     "type": "idol",
     "image": "./images/stories/idol-stories/white-and-black-wartime/rei-war.png",
     "characters": ["rei", "aira", "eichi"],
+    
   "description": "Of course. I'll be delighted to serve you some tea hot enough to scald your tongue...♪",
     "url": "./stories/idol-stories/white-and-black-wartime/index.html",
     "dateAdded": "2026-11-10",
@@ -546,6 +548,7 @@
     "title": "People and Fish",
     "type": "idol",
     "image": "./images/stories/idol-stories/people-and-fish/kanatapeople.png",
+    "statuses": ["complete"],
     "characters": ["kanata", "souma", "kaoru"],
        "description": "An oarfish?! Where on earth were you hiding that?!",
     "url": "./stories/idol-stories/people-and-fish/index.html",
