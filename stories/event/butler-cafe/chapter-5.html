@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 5 | Butler Café</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="../../../index.html">MEPHINOMALY ☾</a>
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+            <a class="back-link" href="index.html">← Back to directory</a>
+
+            <div class="chapter-header">
+                <h1>Butler Café</h1>
+                <h2>Butler Coffee / Chapter 5</h2>
+            </div>
+
+            <div class="chapter-characters">
+              <img src="../../../images/characters/undead/kaoru.webp" alt="Kaoru Hakaze">
+              <img src="../../../images/characters/rabits/hajime.webp" alt="Hajime Shino">
+             
+               
+               
+            </div>
+
+            <div class="oissu">
+                
+                <figure>
+    <img src="../../../images/stories/event/butler-cafe/chapter501.webp" alt="Chapter 5"></figure>
+<p><b>Hajime:</b> Excuse me.</p>
+
+<p>Um. Is Akehoshi-senpai here?</p>
+
+<p><b>Kaoru:</b> (What rotten luck for someone to show up. Ah well, I’ll just send them on their way.)</p>
+
+<p>He’s a member of Trickstar, right? No, it’s just me and Transfer Student-chan in here.</p>
+
+<p><b>Hajime:</b> Is that so? …That's a shame.</p>
+
+<p>Hm? You'll let me know when Akehoshi-senpai comes back? Thank you very much, Transfer Student-senpai.</p>
+
+<p>But, please don’t worry about it. It’s nothing urgent. I’ll just wait until I see him tomorrow.</p>
+
+<p>Um… could I ask you something, though?</p>
+
+<p>The senpai standing next to you... is Hakaze Kaoru-senpai from UNDEAD, right?</p>
+
+<p>Ah, I'm glad I got that right. I was a little worried I'd made a mistake.</p>
+
+<p>What brings you here, senpai?</p>
+ <figure>
+    <img src="../../../images/stories/event/butler-cafe/chapter502.webp" alt="Chapter 5"></figure>
+<p><b>Kaoru:</b> I'm talking to her about making my outfit for the School Festival.</p>
+
+<p><b>Hajime:</b> Ah, I see. It's coming up quite soon, isn't it? We're busy with preparations too, over in Ra*bits...♪</p>
+
+<p>What’s the matter, Transfer Student-senpai? You don’t look very well…</p>
+
+<p>You’re worried about making all of UNDEAD’s outfits whilst also helping out Trickstar with their display?</p>
+
+<p><b>Kaoru:</b> Didn't I say you only had to make mine? Honestly, Transfer Student-chan, you really ought to let people finish what they're saying before you jump to conclusions.</p>
+
+<p>Hm? You want to do a proper job because you're a producer?</p>
+
+<p>Well, I do admire how earnest you are, but you need to learn that sometimes it's all right to compromise, too. If you push yourself too hard and end up collapsing, that rather defeats the purpose, doesn't it~?</p>
+
+<p><b>Hajime:</b> If that’s the case, I could make UNDEAD’s costumes?</p>
+
+<p><b>Kaoru:</b> Huh? But you're in Ra*bits. Why would you want to make costumes for a rival unit?</p>
+
+<p>Besides, I'm sure your leader would have some choice words about that.</p>
+
+<p>And more importantly, I want <i>her</i> to make them for me. I wouldn't be particularly happy knowing they'd been made by another man.</p>
+
+<p>What is it, Transfer Student-chan? You clearly want to say something, don't you? I couldn't possibly ignore that look in your eyes.</p>
+
+<p>Hmm... So you'll make the costumes, but you don't think you can manage them all by yourself. And you're asking if he can help you out? Well, well. You've certainly thought this through, haven't you~?</p>
+
+<p>I'm afraid that's a no, though. Like I said, I want <i>you</i> to make them. Even if he's only helping, I can't have another man getting involved.</p>
+
+<p>Now, if it were another girl, that'd be a different matter ♪</p>
+ <figure>
+    <img src="../../../images/stories/event/butler-cafe/chapter503.webp" alt="Chapter 5"></figure>
+<p><b>Hajime:</b> I’ll put everything I have into it! So, please, let me help!</p>
+
+<p><b>Kaoru:</b> W-Whoa! You don't have to bow your head like that! You're making me look like the bad guy here… Well, I suppose I was asking a bit much of her.</p>
+
+<p>And since she's asking me too, it'd be pretty pathetic of me to throw a tantrum over it.</p>
+
+<p>Fine, then. I'll leave the outfit-making to Transfer Student-chan and... <i>you</i>.</p>
+
+<p><b>Hajime:</b> Thank y–</p>
+
+<p><b>Kaoru:</b> However, I do have one condition. It's nothing difficult, so don't worry ♪</p>
+
+<p>And that condition is—</p>
+            </div>
+
+            <nav class="chapter-navigation">
+                <a href="chapter-4.html">← Previous chapter</a>
+                <a href="chapter-6.html">Next chapter →</a>
+            </nav>
+        </article>
+    </main>
+
+    <script src="../../../main.js"></script>
+    <script src="../../../page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            themeToggle.textContent = currentTheme === "dark"
+                ? "☀ Light mode"
+                : "☾ Dark mode";
+        }
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            document.documentElement.dataset.theme = newTheme;
+            localStorage.setItem("archive-theme", newTheme);
+            updateThemeButton();
+        });
+
+        updateThemeButton();
+    </script>
+</body>
+</html>
