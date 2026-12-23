@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 7 | Butler Café</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="../../../index.html">MEPHINOMALY ☾</a>
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+            <a class="back-link" href="index.html">← Back to directory</a>
+
+            <div class="chapter-header">
+                <h1>Butler Café</h1>
+                <h2>Butler Coffee / Chapter 7</h2>
+            </div>
+
+            <div class="chapter-characters">
+               <img src="../../../images/characters/undead/kaoru.webp" alt="Kaoru Hakaze" title="Kaoru Hakaze">
+               <img src="../../../images/characters/undead/koga.webp" alt="Koga Oogami">
+                <img src="../../../images/characters/undead/rei.webp" alt="Rei Sakuma">
+              
+               <img src="../../../images/characters/undead/adonis.webp" alt="Adonis Otogari">
+       
+         
+             
+               
+               
+            </div>
+
+            <div class="oissu">
+                <blockquote><p><b>Location:</b> Butler Classroom</p></blockquote>
+                <figure>
+    <img src="../../../images/stories/event/butler-cafe/chapter701.webp" alt="Chapter 7"></figure>
+
+<p><b>Koga:</b> GrrraaHH! What’s the point of dressing up all proper like this!? It’s so tight, I can hardly breathe!!</p>
+
+<p>Ughhhh! I can’t take it anymore! I’m gonna go get changed!</p>
+
+<p><b>Rei:</b> Halt, Wanko. We are yet to open and you see fit to go get changed?</p>
+
+<p>If you pop off whilst a crowd of customers arrive, we’d be in quite the predicament, wouldn’t we?</p>
+
+<p>Come now, don’t go kicking the chairs. Honestly, what an unruly puppy you are.</p>
+
+<p>You look the spitting image of a butler but I rather doubt appearances alone will be sufficient to satisfy our customers.</p>
+
+<p><b>Adonis:</b> …I feel the same as Oogami. I’m not very good at entertaining people.</p>
+
+<p>No matter if I look the part, it’s still me underneath the clothes. I’m not capable of making lively conversation.</p>
+
+<p><b>Kaoru:</b> Don’t worry about it, I’ve got that covered~</p>
+
+<p>You can never have too many cute girls hanging around, right? I mean, I basically spend every day at a school that's pretty much only guys, so I think I’m entitled to a little treat ♪</p>
+
+<p>I asked a bunch of girls if they’d come, and they said they totally would~. Mhm, I just can’t wait~♪</p>
+  <figure>
+    <img src="../../../images/stories/event/butler-cafe/chapter702.webp" alt="Chapter 7"></figure>
+<p><b>Rei:</b> You’re certainly in high spirits. So all it takes to get Kaoru-kun motivated is the prospect of girls?</p>
+
+<p><b>Kaoru:</b> Pretty much~. Actually, that’s not the only thing I’m looking forward to. There’s “one more thing” but that’s staying a secret for now.</p>
+
+<p><b>Rei:</b> Please don’t tell me you plan on sneaking off halfway through.</p>
+
+<p><b>Kaoru:</b> Don’t worry about it. This “one more thing” will actually help with sales~</p>
+
+<p><b>Rei:</b> Then, I suppose I shouldn't complain…</p>
+
+<p><b>Adonis:</b> Sakuma-senpai. It seems to be growing noisy outside.</p>
+
+<p><b>Rei:</b> Mhm. It seems our guests are arriving. Everyone, take your places!</p>
+
+<p>The UNDEAD Butler Café is open for business. Let us grant these fair maidens a night to remember…♪</p>
+
+<p><b>Kaoru:</b> A night? It’s barely midday…?</p>
+            </div>
+
+            <nav class="chapter-navigation">
+                <a href="chapter-6.html">← Previous chapter</a>
+                <a href="chapter-8.html">Next chapter →</a>
+            </nav>
+        </article>
+    </main>
+
+    <script src="../../../main.js"></script>
+    <script src="../../../page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            themeToggle.textContent = currentTheme === "dark"
+                ? "☀ Light mode"
+                : "☾ Dark mode";
+        }
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            document.documentElement.dataset.theme = newTheme;
+            localStorage.setItem("archive-theme", newTheme);
+            updateThemeButton();
+        });
+
+        updateThemeButton();
+    </script>
+</body>
+</html>
