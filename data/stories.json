@@ -1053,6 +1053,33 @@
         "url": "./stories/idol-stories/thoughts-i-want-to-convey/index.html",
         "dateAdded": "2026-12-17"
     }
+},
+{
+    "id": "butler-cafe",
+    "title": "Butler Café",
+    "type": "event",
+    "statuses": ["needs-proofreading"],
+    "image": "./images/stories/event/butler-cafe/butler-cafe.png",
+    "characters": [
+       "kaoru",
+      "koga",
+      "rei",
+      "adonis",
+      "eichi",
+      "hajime",
+      "arashi",
+      "ritsu"
+    ],
+        "era": "es!",
+       "description": "Every year, the School Festival is held. Other units have begun preparing their displays, but UNDEAD is yet to come up with an idea, however Kaoru says he wants to help! What on earth could his bright idea be?",
+    "url": "./stories/event/butler-cafe/index.html",
+    "dateAdded": "2026-12-24",
+    "eventDate": "2015-06-17",
+    "latestChapter": {
+        "title": "Chapter 1",
+        "url": "./stories/event/butler-cafe/index.html",
+        "dateAdded": "2026-12-24"
+    }
 }
  
    
