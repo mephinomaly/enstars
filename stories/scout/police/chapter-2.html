@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 2 | Police</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="../../../index.html">MEPHINOMALY ☾</a>
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+            <a class="back-link" href="index.html">← Back to directory</a>
+
+            <h1>Scout! Police</h1>
+            <h2>Police / Chapter 2</h2>
+
+            <div class="chapter-characters">
+              
+                   <img src="../../../images/characters/undead/adonis.webp" alt="Adonis Otogari" title="Adonis Otogari">
+                    <img src="../../../images/characters/trickstar/makoto.webp" alt="Makoto Yuuki" title="Makoto Yuuki">
+                     <img src="../../../images/characters/fine/yuzuru.webp" alt="Yuzuru Fushimi" title="Yuzuru Fushimi">
+              
+                   
+            </div>
+
+            <div class="oissu">
+              <blockquote>
+              <p><b>Location:</b> Corridor</p></blockquote>
+                <figure>
+    <img src="../../../images/stories/scout/police/police201.webp" alt="Police Chapter 2">
+</figure>
+    
+
+<p><b>Makoto:</b> Huh…? You forgive me?</p>
+
+<p>T-Thank you, Anzu-chan!</p>
+
+<p>I'll take that to heart! I'll try my best not to get so worked up about you spending time with members of other units!</p>
+
+<p>B-But I’d be happy if you put Trickstar first. S-sorry. I said something a bit presumptuous!</p>
+
+<p>Umm... Well, I'd better get going—</p>
+
+<p>…!? W-why have you suddenly grabbed my arm?</p>
+
+<p>It's embarrassing when you stare at me like that. You’re making me worry that I’ve done something else wrong~?</p>
+
+<p>You want to talk to me about something? W-what is it…?</p>
+
+<p>Is it about how I’m the least talented member of Trickstar, and you think I should just quit!?</p>
+
+<p>I-I’m glad~. I think that would've taken ten years off my life! So... what did you want to talk about?</p>
+
+<p>A police chief for the day event…? I see. So Sagami-sensei asked you to pick someone from each unit.</p>
+
+<p>I'm so happy you chose me as the most suitable candidate from Trickstar ♪</p>
+
+<p>Oh? And you picked Otogari-kun for the same reason?</p>
+
+<p><b>Adonis:</b> …It would seem so. Anzu said she had something she wanted to discuss with me, but she hadn’t explained yet.</p>
+
+<p>What exactly does being a police chief for the day involve?</p>
+<figure>
+    <img src="../../../images/stories/scout/police/police203.webp" alt="Police Chapter 2">
+</figure>
+<p><b>Yuzuru:</b> I believe it involves inspecting the police station and strengthening ties with local residents and police officers.</p>
+
+<p><b>Makoto:</b> F-Fushimi-kun!? W-when did you get here!?</p>
+
+<p><b>Adonis:</b> …I did not notice him either.</p>
+
+<p><b>Yuzuru:</b> Oya? But I wasn't attempting to conceal my presence...? Recently, Bocchama has become rather adept at running away and hiding from me.</p>
+
+<p>So, in order to catch him without alerting him to my presence, I've been practising how to move about silently. My apologies for startling you all.</p>
+
+<p><b>Makoto:</b> I-Is that so? Ahaha. Sounds like you've got your hands full too, Fushimi-kun!</p>
+
+<p><b>Yuzuru:</b> Now that I've devoted myself to serving him, such things are of little consequence.</p>
+
+<p>Though I must admit, his occasional bouts of freewheeling do tend to get my blood boiling.</p>
+
+<p>Fortunately, I've found that a little cleaning helps me regain my composure, so it isn't a problem.</p>
+
+<p><b>Makoto:</b> I've heard that whenever you're assigned classroom cleaning duty, you leave the place absolutely spotless... Is that how you deal with stress?</p>
+
+<p>…You’ve really got it rough…</p>
+<figure>
+    <img src="../../../images/stories/scout/police/police203.webp" alt="Police Chapter 2">
+</figure>
+<p><b>Yuzuru:</b> Not at all. I wouldn't even consider such things a hardship.</p>
+
+<p>If anything, surely Anzu-san is the one who has it harder?</p>
+
+<p>Between producing for all the units, preparing for the Drefes, and now being asked to organise this chief for a day event...</p>
+
+<p>You're an excellent producer, Anzu-san, but I do worry that you might push yourself too hard and end up collapsing.</p>
+
+<p><b>Adonis:</b> Anzu is no longer a small, weak creature. Even so, you still shouldn’t push yourself too hard.</p>
+
+<p>…You have many companions. Don't hesitate to rely on them from time to time. Whatever happens, I'll always be here to lend you my strength.</p>
+
+<p><b>Yuzuru:</b> He’s quite right. Please feel free to rely on myself as well, Anzu-san ♪</p>
+
+<p>Fufu. So you have something you wish to discuss with me? Please, command this Fushimi Yuzuru as you see fit.</p>
+
+<p>I promise to live up to your expectations…♪</p>
+</div>
+
+            <nav class="chapter-navigation">
+                <a href="chapter-1.html">← Back to directory</a>
+                <a href="chapter-3.html">Next chapter →</a>
+            </nav>
+
+        </article>
+    </main>
+
+    <script src="../../../main.js"></script>
+    <script src="../../../page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            themeToggle.textContent = currentTheme === "dark"
+                ? "☀ Light mode"
+                : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            document.documentElement.dataset.theme = newTheme;
+            localStorage.setItem("archive-theme", newTheme);
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>
