@@ -1065,7 +1065,7 @@
     "id": "butler-cafe",
     "title": "Butler Café",
     "type": "event",
-    "statuses": ["needs-proofreading"],
+    "statuses": ["complete"],
     "image": "./images/stories/event/butler-cafe/butler-cafe.png",
     "characters": [
        "kaoru",
