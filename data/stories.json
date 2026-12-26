@@ -369,6 +369,13 @@
     "unit": "Thunderbolt Entertainment",
     "agency": "other",
     "image": "./images/characters/other/nice.png"
+    },
+    {
+  "id": "jin",
+    "name": "Jin Sagami",
+    "unit": "meow",
+    "agency": "other",
+    "image": "./images/characters/other/jin.webp"
     }
   ],
    "stories": [
