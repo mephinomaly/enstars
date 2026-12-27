@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 3 | Police</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="../../../index.html">MEPHINOMALY ☾</a>
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+            <a class="back-link" href="index.html">← Back to directory</a>
+
+            <h1>Scout! Police</h1>
+            <h2>Police / Chapter 3</h2>
+
+            <div class="chapter-characters">
+              
+                   <img src="../../../images/characters/undead/adonis.webp" alt="Adonis Otogari" title="Adonis Otogari">
+                    <img src="../../../images/characters/trickstar/makoto.webp" alt="Makoto Yuuki" title="Makoto Yuuki">
+                     <img src="../../../images/characters/fine/yuzuru.webp" alt="Yuzuru Fushimi" title="Yuzuru Fushimi">
+              
+                   
+            </div>
+
+            <div class="oissu">
+             
+                <figure>
+    <img src="../../../images/stories/scout/police/police301.webp" alt="Police Chapter 3">
+</figure>
+    <p><b>Yuzuru:</b> …My apologies. Would you mind repeating that?</p>
+
+<p>So I wasn’t mistaken. …I see. So you’ve selected me for the Chief for the Day event…</p>
+
+<p>What an honour. I don't believe I'm the most suitable member of <i>fine</i> for the role, but...</p>
+
+<p>None other than Anzu-san selected me, so I shall place my trust in your judgement.</p>
+
+<p>I still have much to learn, but I am looking forward to working with you ♪</p>
+
+<p><b>Makoto:</b> Uh, so that’s Trickstar, UNDEAD, and <i>fine</i> sorted out, then?</p>
+
+<p>Anzu-chan, have you decided who else you’d like to ask from other units?</p>
+
+<p>Ah, so you have?</p>
+
+<p>But, won’t it be a bit of a hassle to call everyone here and explain things to them one by one? I mean, it worked out this time since Fushimi-kun and I happened to be here, but...</p>
+
+<p>Going all the way to their classrooms to explain everything would take ages.</p>
+
+<p><b>Yuzuru:</b> Yuuki-sama is quite right. But I wonder how best we might go about this...</p>
+
+<p>Perhaps Anzu-san could tell us who she's chosen, and we could go and inform them ourselves?</p>
+
+<p>Alternatively, we could use an empty classroom and explain everything there. That might be a little more efficient.</p>
+<figure>
+    <img src="../../../images/stories/scout/police/police302.webp" alt="Police Chapter 3">
+</figure>
+<p><b>Makoto:</b> That's not bad, but I've actually got something even better~ ♪</p>
+
+<p><b>Yuzuru:</b> Oya, so you've an idea, Yuuki-sama? If you’d kindly share, I would be very happy to listen.</p>
+
+<p><b>Makoto:</b> Of course~♪</p>
+
+<p>I'm on the Broadcasting Committee, so I can make an announcement and call over whoever Anzu-chan wants ♪</p>
+
+<p>It'd be a pain for the four of us to go running around looking for everyone, wouldn't it?</p>
+
+<p>But if I make an announcement, we won't have to track anyone down. I think that's probably the easiest way to go about it. What do you think?</p>
+
+<p><b>Adonis:</b> I have no objections.</p>
+
+<p><b>Yuzuru:</b> Nor do I.</p>
+
+<p><b>Makoto:</b> Then, I’ll make an announcement after school.</p>
+
+<p>Ah, where should we meet? And should I mention that it's about the Chief for a Day event?</p>
+
+<p>Yeah? Okay then, I’ll let them know about it~♪</p>
+
+<p><b>Yuzuru:</b> Anzu-san, may I ask you something?</p>
+
+<p>I understand the general idea behind the event. However, I'm not entirely confident that I have a proper grasp of the role.</p>
+
+<p>Perhaps we should arrange a training session... Ah, I see. So you've already planned to gather everyone in the AV room for a briefing.</p>
+
+<p>It would be extremely irresponsible to take on the duties of a police chief without having the faintest idea what we're supposed to do. I'm relieved to hear you've thought of that ♪</p>
+<figure>
+    <img src="../../../images/stories/scout/police/police303.webp" alt="Police Chapter 3">
+</figure>
+<p><b>Adonis:</b> …</p>
+
+<p><b>Makoto:</b> Oh, Otogari-kun. You’re making a face. Is there something bothering you?</p>
+
+<p><b>Adonis:</b> I’ve lived abroad for a long time. so I'm not entirely sure what to make of this Chief for a Day business… I see. So you’ll explain everything tomorrow?</p>
+
+<p>Alright. Then, I’ll refrain from bombarding you with questions.</p>
+
+<p>Kanzaki only just told me I should stop asking questions about every little thing.</p>
+
+<p>In any case, I'll be counting on you tomorrow, Anzu.</p>
+
+</div>
+
+            <nav class="chapter-navigation">
+                <a href="chapter-2.html">← Previous chapter</a>
+                <a href="chapter-4.html">Next chapter →</a>
+            </nav>
+
+        </article>
+    </main>
+
+    <script src="../../../main.js"></script>
+    <script src="../../../page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            themeToggle.textContent = currentTheme === "dark"
+                ? "☀ Light mode"
+                : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme = document.documentElement.dataset.theme || "light";
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            document.documentElement.dataset.theme = newTheme;
+            localStorage.setItem("archive-theme", newTheme);
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>

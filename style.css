@@ -978,16 +978,16 @@ body.page-leaving {
 }
 
 :root[data-theme="dark"] .status-complete {
-    color: #A6CBAF;
+    color: #9074D2;
     background: rgba(166, 203, 175, 0.10);
 }
 
 :root[data-theme="dark"] .status-in-progress {
-    color: #E3C58B;
+    color: #E8ACEA;
     background: rgba(227, 197, 139, 0.10);
 }
 
 :root[data-theme="dark"] .status-needs-proofreading {
-    color: #DDA6B8;
+    color: #58184E;
     background: rgba(221, 166, 184, 0.10);
 }
