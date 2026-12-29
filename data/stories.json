@@ -1087,6 +1087,31 @@
         "url": "./stories/event/butler-cafe/index.html",
         "dateAdded": "2026-12-24"
     }
+},
+{
+    "id": "police",
+    "title": "Scout! Police",
+    "type": "scout",
+    "statuses": ["in-progress"],
+    "image": "./images/stories/scout/police/adonispolice.png",
+    "characters": [
+       "adonis",
+      "yuzuru",
+      "chiaki",
+      "tsukasa",
+      "makoto",
+      "jin"
+    ],
+        "era": "es!",
+       "description": "One person from each unit is selected to partake as Police Chiefs for a Day. They have to take part in a seminar on how to act like a policeman...?",
+    "url": "./stories/scout/police/index.html",
+    "dateAdded": "2026-12-29",
+    "eventDate": "2015-10-16",
+    "latestChapter": {
+        "title": "Chapter 1",
+        "url": "./stories/scout/police/index.html",
+        "dateAdded": "2026-12-29"
+    }
 }
  
    
