@@ -480,6 +480,9 @@ if (cardStatus) {
 if (story.type === "idol") {
     card.classList.add("idol-story-card");
 }
+if (story.type === "sub") {
+    card.classList.add("idol-story-card");
+}
 
 if (story.id === "backdoor") {
     card.classList.add("backdoor-story-card");
