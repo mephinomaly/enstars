@@ -975,6 +975,55 @@ body.page-leaving {
     color: #DDA6B8;
     background: rgba(221, 166, 184, 0.10);
 }
+
+.direct-panel-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+    margin: 0 0 8px  
+}
+.direct-panel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    min-height: 38px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    text-decoration: none
+}
+
+.direct-panel-button:hover {
+    background: var(--accent-dark);
+    border-color: var(--accent-dark);
+    color: #ffffff
+   
+}
+.direct-panel-button:focus-visible {
+    outline: 2px solid var(--accent-dark);
+    outline-offset: 2px;
+}
+@media (max-width: 600px) {
+     .direct-panel-nav {
+        justify-content: right;
+        gap: 7px;
+        margin-bottom: 20px;
+    }
+
+    .direct-panel-button {
+        padding: 8px 13px;
+        font-size: 11px;
+    }
+}
+
+
     </style>
 </head>
 
@@ -1008,7 +1057,18 @@ body.page-leaving {
 
     
 <section class="section">
-    <div class="section-heading">FILTERS ✧</div>
+    <nav class="direct-panel-nav">
+        <a href="./changelog.html" class="direct-panel-button">
+            Changelog
+        </a>
+        <a href="./wips.html" class="direct-panel-button">
+            WIPs
+        </a>
+        <a href="./ledger.html" class="direct-panel-button">
+            Ledger
+        </a>
+    </nav>
+
 
 
 <div class="homepage-feature-row">

@@ -881,6 +881,7 @@ body.page-leaving {
     margin: 0 0 18px;
     font-size: 1.15rem;
     color: var(--text);
+    padding-top: 12px;
 }
 
 .prose-story-info-row {
@@ -890,6 +891,7 @@ body.page-leaving {
     gap: 16px;
     padding: 10px 14px;
     border-radius: 8px;
+    margin-bottom: 10px;
 }
 
 .prose-story-info-row:nth-of-type(even) {

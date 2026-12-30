@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Changelog ☾ | MEPHINOMALY</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="./index.html">MEPHINOMALY ☾</a>
+
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+          
+
+            <div class="prose-story-header">
+                <h1>Changelog ☾</h1>
+                <p class="prose-story-subtitle">
+                   Added stories, edits, and any updates will be listed here.
+                </p>
+            </div>
+
+            <div class="prose-story-content">
+    <h2>30/12/2026</h2>
+    <p>Added relevant pages</p>
+    <p>Added Changelog, WIPs, and Ledger buttons</p>
+                <p>Added Sub Story "Protector" Adonis Otogari 3*</p>
+                 <h2>29/12/2026</h2>
+                 <p>Added Sub Story category to JS and search</p>
+                <p>Added Sub Story "Vampire Brothers" Rei Sakuma 3*</p>
+                <h2>28/12/2026</h2>
+                <p>Added Chapter 5 of Scout! Police</p>
+            </div>
+
+        </article>
+    </main>
+
+    <script src="./page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.textContent = isDark ? "☀ Light mode" : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme === "dark";
+
+            if (isDark) {
+                document.documentElement.dataset.theme = "light";
+                localStorage.setItem("archive-theme", "light");
+            } else {
+                document.documentElement.dataset.theme = "dark";
+                localStorage.setItem("archive-theme", "dark");
+            }
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>

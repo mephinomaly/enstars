@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Translation Ledger ☾ | MEPHINOMALY</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="./index.html">MEPHINOMALY ☾</a>
+
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+          
+
+            <div class="prose-story-header">
+                <h1>Translation Ledger ☾</h1>
+                <p class="prose-story-subtitle">
+                   This is the total lines of dialogue I have translated. It does <b>not</b> include stories like <i>Backdoor</i>, voicelines, or story summaries.
+                </p>
+              
+            </div>
+
+           <section class="prose-story-info">
+                <h2>Total lines translated:</h2>
+
+                <div class="prose-story-info-row">
+                    <span>Total:</span>
+                    <span>11,559</span>
+                </div>
+
+               
+
+               <h2>UNDEAD lines translated:</h2>
+
+                <div class="prose-story-info-row">
+                    <span>Rei:</span>
+                    <span>1,803</span>
+                </div>
+                <div class="prose-story-info-row">
+                    <span>Kaoru:</span>
+                    <span>1,828</span>
+                </div>
+                <div class="prose-story-info-row">
+                    <span>Koga:</span>
+                    <span>1,665</span>
+                </div>
+                <div class="prose-story-info-row">
+                    <span>Adonis:</span>
+                    <span>1,557</span>
+                </div>
+                <div class="prose-story-info-row">
+                    <span>Total:</span>
+                    <span>6,853 (59.2%!)</span>
+                </div>
+
+              
+            </section>
+
+        </article>
+    </main>
+
+    <script src="./page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.textContent = isDark ? "☀ Light mode" : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme === "dark";
+
+            if (isDark) {
+                document.documentElement.dataset.theme = "light";
+                localStorage.setItem("archive-theme", "light");
+            } else {
+                document.documentElement.dataset.theme = "dark";
+                localStorage.setItem("archive-theme", "dark");
+            }
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>

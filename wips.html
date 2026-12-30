@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WIPs ☾ | MEPHINOMALY</title>
+
+    <script>
+        const savedTheme = localStorage.getItem("archive-theme");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="./index.html">MEPHINOMALY ☾</a>
+
+            <button class="theme-button" id="theme-toggle" type="button">
+                ☾ Dark mode
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="chapter-page">
+
+          
+
+            <div class="prose-story-header">
+                <h1>WIPs ☾</h1>
+                <p class="prose-story-subtitle">
+                   Anything in progress or any projects I'm working on are listed below.
+                </p>
+            </div>
+
+            <div class="prose-story-content">
+    <h2>Currently translating:</h2>
+                <p>Deciding...</p>
+        <h2>Stories I'm hoping to translate:</h2>
+        <p>Doggy Park Picnic</p>
+          <p>1001 Arabian Nights</p>
+          <p>Athletics</p>
+          <p>Card Battler</p>
+         <p>The Guide | Rei Sakuma 4* (ES!)</p>
+                 <p>Silver Bullet | Rei Sakuma 3* (ES!)</p>
+                 <p>Adonis Otogari Sub Story 1</p>
+                  <p>Adonis Otogari Sub Story 2</p>
+                   <p>Adonis Otogari Sub Story 3</p>
+                    <p>Koga Oogami Sub Story 1</p>
+                     <p>Kaoru Hakaze Sub Story 1</p>
+                     <p>Kaoru Hakaze Sub Story 2</p>
+                     <p>Kaoru Hakaze Sub Story 3</p>
+                     <p>Rei Sakuma Sub Story 1</p>
+                      <p>Rei Sakuma Sub Story 2</p>
+                <h2>Other projects:</h2>
+                <p>UNDEAD speech guide</p>
+                <p>Secret!!!!!!</p>
+            </div>
+
+        </article>
+    </main>
+
+    <script src="./page-transition.js"></script>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function updateThemeButton() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.textContent = isDark ? "☀ Light mode" : "☾ Dark mode";
+        }
+
+        updateThemeButton();
+
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme === "dark";
+
+            if (isDark) {
+                document.documentElement.dataset.theme = "light";
+                localStorage.setItem("archive-theme", "light");
+            } else {
+                document.documentElement.dataset.theme = "dark";
+                localStorage.setItem("archive-theme", "dark");
+            }
+
+            updateThemeButton();
+        });
+    </script>
+
+</body>
+</html>
