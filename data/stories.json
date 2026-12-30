@@ -1130,24 +1130,6 @@
         "url": "./stories/sub-stories/vampire-brothers/index.html",
         "dateAdded": "2026-12-29"
     }
-},
- {
-    "id": "protector",
-    "title": "Protector",
-    "type": "sub",
-    "statuses": ["needs-proofreading"],
-    "image": "./images/stories/sub-stories/protector/adonisprotect.webp",
-       "era": "es!",
-    "characters": ["adonis", "mitsuru"],
-  "description": "Hnng, but Ado-chan-senpai is gentle, too, ya know~? I loveeeee youuuu ♪",
-    "url": "./stories/sub-stories/protector/index.html",
-    "dateAdded": "2026-12-30",
-    "eventDate": "2015-12-26",
-    "latestChapter": {
-        "title": "Protector",
-        "url": "./stories/sub-stories/protector/index.html",
-        "dateAdded": "2026-12-30"
-    }
 }
  
    
