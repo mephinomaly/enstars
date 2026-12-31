@@ -16,6 +16,20 @@ TRACKED = {
     "Koga": {"koga", "koga oogami"},
     "Adonis": {"adonis", "adonis otogari"},
     "Wataru": {"wataru", "wataru hibiki"},
+    "HiMERU": {"himeru", "himeru"},
+    "Souma": {"souma", "souma kanzaki"},
+    "Keito": {"keito", "keito hasumi"},
+    "Yuzuru": {"yuzuru", "yuzuru fushimi"},
+    "Kuro": {"kuro", "kuro kiryu"},
+    "Hajime": {"hajime", "hajime shino"},
+    "Tomoya": {"tomoya", "tomoya mashiro"},
+    "Mitsuru": {"mitsuru", "mitsuru tenma"},
+    "Nagisa": {"nagisa", "nagisa ran"},
+    "Hiyori": {"hiyori", "hiyori tomoe"},
+    "Ibara": {"ibara", "ibara saegusa"},
+    "Jun": {"jun", "jun sazanami"},
+
+
 }
 
 
@@ -166,6 +180,20 @@ def main():
             "Koga": counts["Koga"],
             "Adonis": counts["Adonis"],
             "Wataru": counts["Wataru"],
+            "HiMERU": counts["HiMERU"],
+            "Souma": counts["Souma"],
+            "Keito": counts["Keito"],
+            "Yuzuru": counts["Yuzuru"],
+            "Kuro": counts["Kuro"],
+            "Hajime": counts["Hajime"],
+            "Tomoya": counts["Tomoya"],
+            "Mitsuru": counts["Mitsuru"],
+            "Nagisa": counts["Nagisa"],
+            "Ibara": counts["Ibara"],
+            "Jun": counts["Jun"],
+
+    
+
         },
         "files_scanned": files_scanned,
     }
