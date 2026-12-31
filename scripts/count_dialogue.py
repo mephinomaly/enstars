@@ -15,6 +15,7 @@ TRACKED = {
     "Kaoru": {"kaoru", "kaoru hakaze"},
     "Koga": {"koga", "koga oogami"},
     "Adonis": {"adonis", "adonis otogari"},
+    "Wataru": {"wataru", "wataru hibiki"},
 }
 
 
@@ -164,6 +165,7 @@ def main():
             "Kaoru": counts["Kaoru"],
             "Koga": counts["Koga"],
             "Adonis": counts["Adonis"],
+            "Wataru": counts["Wataru"],
         },
         "files_scanned": files_scanned,
     }
