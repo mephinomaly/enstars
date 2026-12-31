@@ -191,6 +191,7 @@ def main():
             "Nagisa": counts["Nagisa"],
             "Ibara": counts["Ibara"],
             "Jun": counts["Jun"],
+            "Hiyori": counts["Hiyori"],
 
     
 
