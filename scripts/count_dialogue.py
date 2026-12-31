@@ -6,9 +6,7 @@ import re
 from pathlib import Path
 STORIES_DIR = Path(".")
 
-
 OUTPUT_FILE = Path("translation-stats.json")
-
 
 TRACKED = {
     "Rei": {"rei", "rei sakuma"},
@@ -31,16 +29,12 @@ TRACKED = {
 
 
 }
-
-
 def clean(text):
     return re.sub(r"\s+", " ", text).strip()
-
 
 def tracked_name(speaker):
     if not speaker:
         return None
-
     normalized = clean(speaker).casefold()
 
     for name, aliases in TRACKED.items():
@@ -49,21 +43,16 @@ def tracked_name(speaker):
 
     return None
 
-
 class StoryParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-
         self.oissu_depth = 0
         self.blockquote_depth = 0
         self.in_p = False
         self.bold_depth = 0
-
         self.p_parts = []
         self.bold_parts = []
         self.paragraphs = []
-
-
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
         attrs = dict(attrs)
