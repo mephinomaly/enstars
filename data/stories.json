@@ -1131,7 +1131,29 @@
         "url": "./stories/sub-stories/protector/index.html",
         "dateAdded": "2026-12-30"
     }
+},
+{
+    "id": "1001-nights",
+    "title": "Scout! 1001 Arabian Nights",
+    "type": "scout",
+    "statuses": ["in-progress"],
+    "image": "./images/stories/scout/1001-nights/1001-nights.webp",
+       "era": "es!",
+    "characters": ["adonis", "kaoru", "rei", "koga", "nazuna"],
+  "description": "TBA",
+    "url": "./stories/scout/1001-nights/index.html",
+    "dateAdded": "2027-01-01",
+    "eventDate": "2016-09-14",
+    "latestChapter": {
+        "title": "Surfer of the Desert Hills",
+        "url": "./stories/scout/1001-nights/chapter-1.html",
+        "dateAdded": "2027-01-01"
+    }
 }
+
+
+
+
 
  
    
