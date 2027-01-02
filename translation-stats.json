@@ -1,10 +1,10 @@
 {
-  "total": 11559,
+  "total": 11613,
   "characters": {
     "Rei": 1803,
-    "Kaoru": 1828,
+    "Kaoru": 1872,
     "Koga": 1665,
-    "Adonis": 1557,
+    "Adonis": 1567,
     "Wataru": 231,
     "HiMERU": 252,
     "Souma": 76,
@@ -19,5 +19,5 @@
     "Jun": 272,
     "Hiyori": 188
   },
-  "files_scanned": 219
+  "files_scanned": 221
 }

@@ -1092,7 +1092,7 @@
     "id": "police",
     "title": "Scout! Police",
     "type": "scout",
-    "statuses": ["in-progress"],
+    "statuses": ["needs-proofreading"],
     "image": "./images/stories/scout/police/adonispolice.png",
     "characters": [
        "adonis",
